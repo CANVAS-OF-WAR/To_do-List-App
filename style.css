@@ -212,11 +212,14 @@ ul {
 
 #sub-main {
     display: flex;
+    flex-wrap: wrap;
 }
 
 @media (max-width:786px) {
     #sub-main {
+        display: flex;
         flex-direction: column;
         gap: 4px;
     }
 }
+
