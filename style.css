@@ -15,14 +15,14 @@ body {
     background-color: white;
     justify-self: center;
     align-self: center;
-    padding: 10px;
+    padding: 28px;
     width: 90%;
-    height: 35rem;
+    height: auto;
 }
 
 @media (max-width: 26rem) {
     #main {
-        height: 30rem;
+        height: auto;
     }
 }
 
@@ -207,4 +207,16 @@ ul {
     justify-self: center;
     align-self: center;
     margin-left: -10%;
+
+}
+
+#sub-main {
+    display: flex;
+}
+
+@media (max-width:786px) {
+    #sub-main {
+        flex-direction: column;
+        gap: 4px;
+    }
 }
